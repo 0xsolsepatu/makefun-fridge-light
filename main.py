@@ -1,4 +1,9 @@
-"""Your Fridge Light Saw Everything at 3 A.M. — one line, fridge-light POV."""
+"""Your Fridge Light Saw Everything at 3 A.M. — one line, fridge-light POV.
+
+The line packs the four judged elements into a single breath: the leftover
+that vanished, the excuse mumbled at 3 a.m., who takes the blame at
+breakfast, and a closing turn from the light itself.
+"""
 
 import os
 

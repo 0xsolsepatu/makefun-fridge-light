@@ -1,14 +1,14 @@
 # Your Fridge Light Saw Everything at 3 A.M.
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-black)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.13](https://img.shields.io/badge/Python-3.13-blue.svg)](https://www.python.org/)
+[![make.fun · u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/0xsolsepatu/makefun-fridge-light/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/0xsolsepatu/makefun-fridge-light/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
 
 A one-line entry spoken by the fridge light at 3 a.m.: the leftover, the
 mumbled excuse, who gets blamed at breakfast, and a final turn — in 160
 characters or fewer.
 
-Bounty: https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d
+Bounty: https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d
 
 ## Run
 
